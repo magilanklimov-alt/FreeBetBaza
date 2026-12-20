@@ -121,3 +121,84 @@ input:focus-visible {
   border-color: #39ff1428;
   box-shadow: 0 0 0 22px #39ff1409, 0 0 0 46px #39ff1406;
 }
+
+/* FreeBetBaza - final neon green polish */
+
+:root {
+  --blue: #39ff14;
+  --cyan: #39ff14;
+  --green: #39ff14;
+}
+
+body {
+  background:
+    radial-gradient(ellipse at 50% -10%, #12355a 0, transparent 48%),
+    radial-gradient(ellipse at 100% 45%, #0c321e 0, transparent 40%),
+    var(--bg);
+}
+
+.hero {
+  border-color: #247a49;
+}
+
+.hero-glow {
+  background: #39ff1425;
+}
+
+.primary-button,
+.go-button {
+  background: linear-gradient(110deg, #39ff14, #00d978);
+  color: #041326;
+}
+
+.country-strip {
+  border-color: #28573f;
+}
+
+.quick-card.active {
+  border-color: #39ff14;
+}
+
+.search-box:focus-within {
+  border-color: #39ff14;
+}
+
+.filter-chip.selected {
+  background: #39ff14;
+  color: #041326;
+  border-color: #39ff14;
+}
+
+.offer-card {
+  border-color: #244568;
+}
+
+.offer-card:hover {
+  border-color: #39ff14;
+}
+
+.offer-type {
+  background: #103524;
+  color: #8bff75;
+}
+
+.amount {
+  color: #72ff58;
+}
+
+.bottom-nav {
+  border-top-color: #28573f;
+}
+
+.nav-item.active {
+  color: #39ff14;
+}
+
+.modal-card {
+  border-color: #28573f;
+}
+
+.country-option.selected {
+  border-color: #39ff14;
+  background: #103524;
+}
