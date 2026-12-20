@@ -1,6 +1,6 @@
 
 (() => {
-  const API_URL = 'http://127.0.0.1:8001/api';
+  const API_URL = 'https://tidy-tulip-orchid.noconfig.online/api';
 
   const tg = window.Telegram?.WebApp;
   if (tg) {
