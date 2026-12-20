@@ -61,3 +61,63 @@ input:focus-visible {
   outline: 2px solid #39ff14;
   outline-offset: 3px;
 }
+
+/* FreeBetBaza - remaining neon green colors */
+.brand-mark {
+  background: linear-gradient(145deg, #39ff14, #00a83b);
+  color: #041326;
+  box-shadow: 0 0 25px #39ff1455;
+}
+
+.brand-copy strong span {
+  color: #39ff14;
+}
+
+.country-change,
+.text-button {
+  color: #7dff65;
+}
+
+.quick-card.active {
+  border-color: #39ff14;
+  background: linear-gradient(145deg, #103b2a, #0a2030);
+}
+
+.count-pill {
+  background: #103524;
+  border-color: #286d3a;
+  color: #8bff75;
+}
+
+.filter-chip.selected {
+  background: linear-gradient(110deg, #39ff14, #00d978);
+  color: #041326;
+  border-color: #39ff14;
+}
+
+.offer-card {
+  border-color: #244568;
+}
+
+.offer-card:hover {
+  border-color: #39ff1470;
+}
+
+.bookmaker-mini:hover {
+  border-color: #39ff1480;
+  background: #103124;
+}
+
+.nav-item.active {
+  color: #39ff14;
+}
+
+.country-option.selected {
+  border-color: #39ff14;
+  background: #103524;
+}
+
+.hero-lines {
+  border-color: #39ff1428;
+  box-shadow: 0 0 0 22px #39ff1409, 0 0 0 46px #39ff1406;
+}
