@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#061326">
+  <title>FreeBetBaza — Mini App</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="https://telegram.org/js/telegram-web-app.js"></script>
+</head>
+<body>
+  <div class="app-shell">
+    <header class="topbar">
+      <div class="brand-mark">♛</div>
+      <div class="brand-copy"><strong>Free<span>Bet</span>Baza</strong><small>БОНУСЫ · ФРИБЕТЫ · АКЦИИ</small></div>
+      <button class="icon-button" id="profileShortcut" aria-label="Профиль">◉</button>
+    </header>
+
+    <main>
+      <section class="hero">
+        <div class="hero-glow"></div>
+        <div class="hero-content">
+          <div class="eyebrow"><span class="live-dot"></span> КАТАЛОГ ПРЕДЛОЖЕНИЙ</div>
+          <h1>Бонусы и<br><span>фрибеты</span></h1>
+          <p>Находи предложения букмекеров для своей страны.</p>
+          <button class="primary-button" id="heroBrowse">Смотреть предложения <span>↗</span></button>
+        </div>
+        <div class="hero-ball" aria-hidden="true">⚽</div>
+        <div class="hero-lines"></div>
+      </section>
+
+      <section class="country-strip">
+        <div><small>ТВОЯ СТРАНА</small><strong id="countryLabel">🇷🇺 Россия</strong></div>
+        <button id="countryOpen" class="country-change">Изменить⌄</button>
+      </section>
+
+      <section class="section-block">
+        <div class="section-heading"><div><small class="section-kicker">НАВИГАЦИЯ</small><h2>Что ищем?</h2></div></div>
+        <div class="quick-grid">
+          <button class="quick-card active" data-filter="Все"><span class="quick-icon blue">✦</span><strong>Все</strong><small>Предложения</small></button>
+          <button class="quick-card" data-filter="Бонус"><span class="quick-icon green">＋</span><strong>Бонусы</strong><small>Для игроков</small></button>
+          <button class="quick-card" data-filter="Фрибет"><span class="quick-icon purple">⚡</span><strong>Фрибеты</strong><small>Бесплатные ставки</small></button>
+          <button class="quick-card" data-filter="Акция"><span class="quick-icon gold">♛</span><strong>Акции</strong><small>Спецпредложения</small></button>
+        </div>
+      </section>
+
+      <section class="section-block offers-section" id="offersSection">
+        <div class="section-heading">
+          <div><small class="section-kicker">ОБНОВЛЯЕМЫЙ КАТАЛОГ</small><h2 id="offersTitle">Популярные предложения</h2></div>
+          <span class="count-pill" id="offerCount">3</span>
+        </div>
+        <label class="search-box"><span>⌕</span><input id="searchInput" type="search" placeholder="Поиск букмекера или акции…"><kbd>⌘ K</kbd></label>
+        <div class="filter-row" id="typeFilters">
+          <button class="filter-chip selected" data-filter="Все">Все</button>
+          <button class="filter-chip" data-filter="Бонус">Бонусы</button>
+          <button class="filter-chip" data-filter="Фрибет">Фрибеты</button>
+          <button class="filter-chip" data-filter="Акция">Акции</button>
+        </div>
+        <div class="notice"><span>ⓘ</span><p>Демонстрационные карточки интерфейса. Перед публикацией подключим проверенные предложения из базы FreeBetBaza.</p></div>
+        <div id="offerList" class="offer-list"></div>
+        <div class="empty-state hidden" id="emptyState">Ничего не найдено. Попробуй изменить поиск или фильтр.</div>
+      </section>
+
+      <section class="section-block bookmakers-section">
+        <div class="section-heading"><div><small class="section-kicker">БЫСТРЫЙ ДОСТУП</small><h2>Букмекеры</h2></div><button class="text-button" id="seeAllBookmakers">Все →</button></div>
+        <div class="bookmaker-row">
+          <div class="bookmaker-mini"><span class="logo logo-blue">1X</span><strong>1xBet</strong></div>
+          <div class="bookmaker-mini"><span class="logo logo-yellow">M</span><strong>Melbet</strong></div>
+          <div class="bookmaker-mini"><span class="logo logo-dark">P</span><strong>Parimatch</strong></div>
+          <div class="bookmaker-mini"><span class="logo logo-red">BB</span><strong>BetBoom</strong></div>
+        </div>
+      </section>
+    </main>
+
+    <nav class="bottom-nav" aria-label="Главная навигация">
+      <button class="nav-item active" data-page="home"><span>⌂</span><small>Главная</small></button>
+      <button class="nav-item" data-page="bookmakers"><span>♧</span><small>Букмекеры</small></button>
+      <button class="nav-item" data-page="favorites"><span>♡</span><small>Избранное</small></button>
+      <button class="nav-item" data-page="profile"><span>◉</span><small>Профиль</small></button>
+    </nav>
+  </div>
+
+  <div class="modal-backdrop hidden" id="countryModal">
+    <div class="modal-card">
+      <div class="modal-heading"><div><small class="section-kicker">ПЕРСОНАЛИЗАЦИЯ</small><h2>Выбери страну</h2></div><button class="icon-button close-modal" aria-label="Закрыть">×</button></div>
+      <p class="modal-subtitle">Покажем предложения, доступные в выбранной стране.</p>
+      <div id="countryList" class="country-list"></div>
+      <button class="primary-button full-width" id="saveCountry">Сохранить выбор</button>
+    </div>
+  </div>
+
+  <div class="toast hidden" id="toast"></div>
+  <script src="app.js"></script>
+</body>
+</html>
