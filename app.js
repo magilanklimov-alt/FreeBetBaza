@@ -202,7 +202,7 @@
       $('offersTitle').textContent = 'Твой профиль';
 
       listElement.innerHTML = `
-        <div class="offer-card ${offer.brand.toLowerCase().includes('fonbet') || offer.brand.toLowerCase().includes('фонбет') ? 'offer-fonbet' : ''}">
+        <div class="offer-card">
           <div class="logo logo-blue">FB</div>
           <div class="offer-main">
             <div class="offer-name">
@@ -290,7 +290,7 @@
     $('offerCount').textContent = filtered.length;
 
     listElement.innerHTML = filtered.map(offer => `
-      <article class="offer-card">
+      <article class="offer-card ${offer.brand.toLowerCase().includes('fonbet') || offer.brand.toLowerCase().includes('фонбет') ? 'offer-fonbet' : ''}">
         <button
           class="heart-button ${favorites.has(offer.id) ? 'saved' : ''}"
           data-fav="${offer.id}"
