@@ -260,3 +260,25 @@ body {
   border: 1px solid #078dff;
   box-shadow: 0 0 18px rgba(0, 141, 255, 0.25);
 }
+/* Яркий текст в карточке Fonbet */
+.offer-card.offer-fonbet {
+  color: #ffffff !important;
+}
+
+.offer-card.offer-fonbet h1,
+.offer-card.offer-fonbet h2,
+.offer-card.offer-fonbet h3,
+.offer-card.offer-fonbet p,
+.offer-card.offer-fonbet span,
+.offer-card.offer-fonbet div {
+  color: #ffffff;
+}
+
+/* Название FONBET — ярко-красное */
+.offer-card.offer-fonbet .offer-brand,
+.offer-card.offer-fonbet .brand,
+.offer-card.offer-fonbet h3:first-child {
+  color: #ff1744 !important;
+  font-weight: 900;
+  text-shadow: 0 0 10px rgba(255, 23, 68, 0.65);
+}
