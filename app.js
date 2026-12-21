@@ -3,6 +3,22 @@
   const API_URL = 'https://tidy-tulip-orchid.noconfig.online/api';
 
   const tg = window.Telegram?.WebApp;
+   // Регистрируем открытие Mini App
+  try {
+    const userId = tg?.initDataUnsafe?.user?.id;
+
+    fetch(`${API_URL}/miniapp/open`, {
+      method: 'POST',
+      headers: {
+        'Content-Type': 'application/json'
+      },
+      body: JSON.stringify({
+        user_id: userId ? String(userId) : null
+      }),
+      keepalive: true
+    }).catch(() => {});
+  } catch (_) {}
+  
   if (tg) {
     tg.ready();
     tg.expand();
