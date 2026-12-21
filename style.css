@@ -226,7 +226,18 @@ body {
     filter: drop-shadow(0 8px 14px #0008);
 }
 
-/* Круглая форма изображения мяча */
+/* Размер и круглая форма мяча */
+.hero-ball {
+    width: 115px;
+    height: 115px;
+    border-radius: 50%;
+    overflow: hidden;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 0;
+}
+
 .hero-ball img {
     display: block;
     width: 100%;
@@ -234,3 +245,4 @@ body {
     object-fit: cover;
     border-radius: 50%;
 }
+
