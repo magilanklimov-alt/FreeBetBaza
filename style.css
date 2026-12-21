@@ -205,8 +205,8 @@ body {
 
 /* Новый мяч для FreeBetBaza */
 .hero-ball {
-    width: 145px;
-    height: 145px;
+    width: 90px;
+    height: 90px;
     right: 12px;
     bottom: 28px;
     display: flex;
