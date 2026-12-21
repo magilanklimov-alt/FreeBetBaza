@@ -202,7 +202,7 @@
       $('offersTitle').textContent = 'Твой профиль';
 
       listElement.innerHTML = `
-        <div class="offer-card">
+        <div class="offer-card ${offer.brand.toLowerCase().includes('fonbet') || offer.brand.toLowerCase().includes('фонбет') ? 'offer-fonbet' : ''}">
           <div class="logo logo-blue">FB</div>
           <div class="offer-main">
             <div class="offer-name">
