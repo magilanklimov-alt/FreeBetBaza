@@ -121,6 +121,7 @@
   function getLogoClass(brand) {
     const name = String(brand || '').toLowerCase();
 
+    if (name.includes('fonbet') || name.includes('фонбет')) return 'logo-fonbet';
     if (name.includes('betboom')) return 'logo-red';
     if (name.includes('winline')) return 'logo-green';
     if (name.includes('melbet')) return 'logo-yellow';
