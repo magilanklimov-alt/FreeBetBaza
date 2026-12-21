@@ -245,4 +245,17 @@ body {
     object-fit: cover;
     border-radius: 50%;
 }
-
+/* Футбольный фон только для карточки Fonbet */
+.offer-card.offer-fonbet {
+  background:
+    linear-gradient(
+      90deg,
+      rgba(4, 14, 30, 0.96) 0%,
+      rgba(4, 14, 30, 0.78) 48%,
+      rgba(4, 14, 30, 0.42) 100%
+    ),
+    url("https://images.unsplash.com/photo-1522778119026-d647f0596c20?auto=format&fit=crop&w=1400&q=85")
+      center / cover no-repeat;
+  border-color: #078dff;
+  box-shadow: 0 0 18px rgba(0, 141, 255, 0.18);
+}
